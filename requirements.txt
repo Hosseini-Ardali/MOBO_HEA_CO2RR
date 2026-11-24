@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+
+torch
+torch-geometric
+gpytorch
+botorch
+
+ase
+scipy
